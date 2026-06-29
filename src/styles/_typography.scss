@@ -1,0 +1,59 @@
+@use 'variables' as v;
+
+// ─── Google Fonts ─────────────────────────────────────────────────────────────
+// Loaded via index.html link tag
+
+// ─── Base Typography ─────────────────────────────────────────────────────────
+body {
+  font-family: v.$font-primary;
+  font-size: 14px;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text);
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.125rem; }
+h5 { font-size: 1rem; }
+h6 { font-size: 0.875rem; }
+
+p {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+small {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+code {
+  font-family: v.$font-mono;
+  font-size: 0.85em;
+  background: var(--color-surface-raised);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  color: var(--color-primary-light);
+}
+
+// ─── Text Utilities ───────────────────────────────────────────────────────────
+.text-primary { color: var(--color-primary) !important; }
+.text-success { color: var(--color-success) !important; }
+.text-warning { color: var(--color-warning) !important; }
+.text-danger  { color: var(--color-danger) !important; }
+.text-muted   { color: var(--color-text-muted) !important; }
+.text-sm      { font-size: 0.75rem !important; }
+.text-base    { font-size: 0.875rem !important; }
+.text-lg      { font-size: 1rem !important; }
+.text-xl      { font-size: 1.125rem !important; }
+.font-medium  { font-weight: 500 !important; }
+.font-semibold{ font-weight: 600 !important; }
+.font-bold    { font-weight: 700 !important; }
